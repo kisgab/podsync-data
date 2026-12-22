@@ -7,7 +7,7 @@
     <category>TV &amp; Film</category>
     <generator>Podsync generator (support us at https://github.com/mxpv/podsync)</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:56:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:58:06 +0000</lastBuildDate>
     <pubDate>Sun, 09 Oct 2011 21:11:57 +0000</pubDate>
     <image>
       <url>https://yt3.ggpht.com/p7PjcTBcET3FI0_RVx-52saSHBnqZnfC7-nHmkK8PQOxrP82C9Vjh-VsmN9VfchE1ppW0TN56A=s800-c-k-c0x00ffffff-no-rj</url>
@@ -21,6 +21,21 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="TV &amp; Film"></itunes:category>
     <item>
+      <guid>Dw8NTXq5i08</guid>
+      <title>Debunking Tölgyessy: az évértékelő hamis tanításai ⎮🎙️POGI PODCAST</title>
+      <link>https://youtube.com/watch?v=Dw8NTXq5i08</link>
+      <description>Tölgyessy Péter Partizán-os évértékelőjének tévedései, hamis tanításai.</description>
+      <pubDate>Sun, 20 Dec 2026 21:06:48 +0000</pubDate>
+      <enclosure url="http://192.168.2.133:8901/Pogi/Dw8NTXq5i08.mp3" length="37857069" type="audio/mpeg"></enclosure>
+      <itunes:author>Pogátsa Zoltán</itunes:author>
+      <itunes:subtitle>Debunking Tölgyessy: az évértékelő hamis tanításai ⎮🎙️POGI PODCAST</itunes:subtitle>
+      <itunes:summary><![CDATA[Tölgyessy Péter Partizán-os évértékelőjének tévedései, hamis tanításai.]]></itunes:summary>
+      <itunes:image href="https://i.ytimg.com/vi/Dw8NTXq5i08/maxresdefault.jpg"></itunes:image>
+      <itunes:duration>35:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:order>1</itunes:order>
+    </item>
+    <item>
       <guid>VCRZ9dB2X40</guid>
       <title>Szociális válság Budapesten ⎮🎙️POGI PODCAST Udvarhelyi Tesszával</title>
       <link>https://youtube.com/watch?v=VCRZ9dB2X40</link>
@@ -33,7 +48,7 @@
       <itunes:image href="https://i.ytimg.com/vi/VCRZ9dB2X40/maxresdefault.jpg"></itunes:image>
       <itunes:duration>1:10:12</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>1</itunes:order>
+      <itunes:order>2</itunes:order>
     </item>
     <item>
       <guid>9KIA8o6aLA4</guid>
@@ -48,7 +63,7 @@
       <itunes:image href="https://i.ytimg.com/vi/9KIA8o6aLA4/maxresdefault.jpg"></itunes:image>
       <itunes:duration>38:42</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>2</itunes:order>
+      <itunes:order>3</itunes:order>
     </item>
     <item>
       <guid>SjxAW7QVruk</guid>
@@ -63,7 +78,7 @@
       <itunes:image href="https://i.ytimg.com/vi/SjxAW7QVruk/maxresdefault.jpg"></itunes:image>
       <itunes:duration>43:05</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>3</itunes:order>
+      <itunes:order>4</itunes:order>
     </item>
     <item>
       <guid>mlDdXAzdbXw</guid>
@@ -78,7 +93,7 @@
       <itunes:image href="https://i.ytimg.com/vi/mlDdXAzdbXw/maxresdefault.jpg"></itunes:image>
       <itunes:duration>34:55</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>4</itunes:order>
+      <itunes:order>5</itunes:order>
     </item>
     <item>
       <guid>O6b_d6CB_bQ</guid>
@@ -93,7 +108,7 @@
       <itunes:image href="https://i.ytimg.com/vi/O6b_d6CB_bQ/maxresdefault.jpg"></itunes:image>
       <itunes:duration>1:31:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>5</itunes:order>
+      <itunes:order>6</itunes:order>
     </item>
     <item>
       <guid>FC18Wtpyfas</guid>
@@ -108,7 +123,7 @@
       <itunes:image href="https://i.ytimg.com/vi/FC18Wtpyfas/maxresdefault.jpg"></itunes:image>
       <itunes:duration>42:14</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>6</itunes:order>
+      <itunes:order>7</itunes:order>
     </item>
     <item>
       <guid>FAovam4mnvc</guid>
@@ -124,7 +139,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/FAovam4mnvc/maxresdefault.jpg"></itunes:image>
       <itunes:duration>34:41</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>7</itunes:order>
+      <itunes:order>8</itunes:order>
     </item>
     <item>
       <guid>UJSTh0H0NG4</guid>
@@ -139,7 +154,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/UJSTh0H0NG4/maxresdefault.jpg"></itunes:image>
       <itunes:duration>48:46</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>8</itunes:order>
+      <itunes:order>9</itunes:order>
     </item>
     <item>
       <guid>Z5cbHdhy36M</guid>
@@ -154,7 +169,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/Z5cbHdhy36M/maxresdefault.jpg"></itunes:image>
       <itunes:duration>39:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>9</itunes:order>
+      <itunes:order>10</itunes:order>
     </item>
     <item>
       <guid>v5jedOdPpAE</guid>
@@ -169,7 +184,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/v5jedOdPpAE/maxresdefault.jpg"></itunes:image>
       <itunes:duration>44:58</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>10</itunes:order>
+      <itunes:order>11</itunes:order>
     </item>
     <item>
       <guid>jrmRe6vodRQ</guid>
@@ -184,7 +199,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/jrmRe6vodRQ/maxresdefault.jpg"></itunes:image>
       <itunes:duration>37:50</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>11</itunes:order>
+      <itunes:order>12</itunes:order>
     </item>
     <item>
       <guid>VsuEBpl-75k</guid>
@@ -199,7 +214,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/VsuEBpl-75k/maxresdefault.jpg"></itunes:image>
       <itunes:duration>44:39</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>12</itunes:order>
+      <itunes:order>13</itunes:order>
     </item>
     <item>
       <guid>nf9lmXktvtQ</guid>
@@ -214,7 +229,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/nf9lmXktvtQ/maxresdefault.jpg"></itunes:image>
       <itunes:duration>1:12:46</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>13</itunes:order>
+      <itunes:order>14</itunes:order>
     </item>
     <item>
       <guid>UOoPBt-mLQM</guid>
@@ -229,7 +244,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/UOoPBt-mLQM/maxresdefault.jpg"></itunes:image>
       <itunes:duration>43:23</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>14</itunes:order>
+      <itunes:order>15</itunes:order>
     </item>
     <item>
       <guid>ycsnSjww4Zk</guid>
@@ -244,7 +259,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/ycsnSjww4Zk/maxresdefault.jpg"></itunes:image>
       <itunes:duration>32:30</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>15</itunes:order>
+      <itunes:order>16</itunes:order>
     </item>
     <item>
       <guid>EXqMXj_jtAw</guid>
@@ -259,7 +274,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/EXqMXj_jtAw/maxresdefault.jpg"></itunes:image>
       <itunes:duration>35:10</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>16</itunes:order>
+      <itunes:order>17</itunes:order>
     </item>
     <item>
       <guid>zzIUBC59fPQ</guid>
@@ -274,7 +289,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/zzIUBC59fPQ/maxresdefault.jpg"></itunes:image>
       <itunes:duration>36:23</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>17</itunes:order>
+      <itunes:order>18</itunes:order>
     </item>
     <item>
       <guid>-J3mVy1aLpA</guid>
@@ -289,7 +304,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/-J3mVy1aLpA/maxresdefault.jpg"></itunes:image>
       <itunes:duration>42:14</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>18</itunes:order>
+      <itunes:order>19</itunes:order>
     </item>
     <item>
       <guid>pmTZY6284dE</guid>
@@ -304,7 +319,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/pmTZY6284dE/maxresdefault.jpg"></itunes:image>
       <itunes:duration>26:54</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>19</itunes:order>
+      <itunes:order>20</itunes:order>
     </item>
     <item>
       <guid>UOoZVNuoz10</guid>
@@ -319,7 +334,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/UOoZVNuoz10/maxresdefault.jpg"></itunes:image>
       <itunes:duration>1:10:11</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>20</itunes:order>
+      <itunes:order>21</itunes:order>
     </item>
     <item>
       <guid>mGuA7A_Yr7I</guid>
@@ -334,7 +349,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/mGuA7A_Yr7I/maxresdefault.jpg"></itunes:image>
       <itunes:duration>40:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>21</itunes:order>
+      <itunes:order>22</itunes:order>
     </item>
     <item>
       <guid>3MBwWxjlE6k</guid>
@@ -349,7 +364,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/3MBwWxjlE6k/maxresdefault.jpg"></itunes:image>
       <itunes:duration>55:41</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>22</itunes:order>
+      <itunes:order>23</itunes:order>
     </item>
     <item>
       <guid>SHWot1Mm8j4</guid>
@@ -364,7 +379,7 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/SHWot1Mm8j4/maxresdefault.jpg"></itunes:image>
       <itunes:duration>31:14</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:order>23</itunes:order>
+      <itunes:order>24</itunes:order>
     </item>
     <item>
       <guid>UI_ayiJbMlI</guid>
@@ -378,21 +393,6 @@ Ezeket beszéli át Pogi és KántorBandi.]]></itunes:summary>
       <itunes:summary><![CDATA[Egyelőre kudarcnak tűnik a SpaceX tőzsdei kibocsátása, elemzők szerint brutálisan túlárazott a papír. De mennyire? Ezt vitatja meg Pogi Kiss L. László csillagásszal, a Magyar Tudományos Akadémia rendes tagjával.]]></itunes:summary>
       <itunes:image href="https://i.ytimg.com/vi/UI_ayiJbMlI/maxresdefault.jpg"></itunes:image>
       <itunes:duration>59:07</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:order>24</itunes:order>
-    </item>
-    <item>
-      <guid>l7zh1Ze0Q_M</guid>
-      <title>Pár hónap van az uniós pénzek elköltésére. Lehetséges ez? ⎮🎙POGI PODCAST Kovács Zoltánnal</title>
-      <link>https://youtube.com/watch?v=l7zh1Ze0Q_M</link>
-      <description>Az uniós pénzek nagy részét az év végéig el kéne költsük. Ehhez képest a magyar uniós pályáztatási rendszer átlagban 20 hónapot ül a döntésen, néha ennél is hosszabban. Az uniós benchmark 3-6 hónap. Hogyan tudnánk elkölteni a pénzeket? Erről beszélget Pogi Kovács Zoltán uniós pályázati tanácsadóval, a Rekontir cégcsoport alapítójával és vezetőjével.</description>
-      <pubDate>Tue, 14 Jul 2026 12:00:05 +0000</pubDate>
-      <enclosure url="http://192.168.2.133:8901/Pogi/l7zh1Ze0Q_M.mp3" length="36139605" type="audio/mpeg"></enclosure>
-      <itunes:author>Pogátsa Zoltán</itunes:author>
-      <itunes:subtitle>Pár hónap van az uniós pénzek elköltésére. Lehetséges ez? ⎮🎙POGI PODCAST Kovács Zoltánnal</itunes:subtitle>
-      <itunes:summary><![CDATA[Az uniós pénzek nagy részét az év végéig el kéne költsük. Ehhez képest a magyar uniós pályáztatási rendszer átlagban 20 hónapot ül a döntésen, néha ennél is hosszabban. Az uniós benchmark 3-6 hónap. Hogyan tudnánk elkölteni a pénzeket? Erről beszélget Pogi Kovács Zoltán uniós pályázati tanácsadóval, a Rekontir cégcsoport alapítójával és vezetőjével.]]></itunes:summary>
-      <itunes:image href="https://i.ytimg.com/vi/l7zh1Ze0Q_M/maxresdefault.jpg"></itunes:image>
-      <itunes:duration>57:37</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:order>25</itunes:order>
     </item>
